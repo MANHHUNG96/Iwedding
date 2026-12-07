@@ -598,7 +598,7 @@ details > summary { cursor: pointer; }
 .seg button[aria-selected="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 3px rgba(59, 48, 48, .12); }
 .bulk-form { display: grid; gap: 10px; }
 .bulk-rows { display: grid; gap: 8px; }
-.bulk-head, .bulk-row { display: grid; grid-template-columns: minmax(110px, 150px) minmax(140px, 1fr) minmax(96px, 120px) minmax(160px, 1.4fr) 36px; gap: 8px; align-items: center; }
+.bulk-head, .bulk-row { display: grid; grid-template-columns: minmax(90px, 120px) minmax(110px, 1fr) minmax(90px, 110px) minmax(120px, 140px) minmax(110px, 130px) minmax(150px, 1.3fr) 36px; gap: 8px; align-items: center; }
 .bulk-head { font-size: .8rem; font-weight: 600; color: var(--muted); }
 .bulk-head small { font-weight: 400; }
 .bulk-row input, .bulk-row select { margin: 0; padding: 8px 10px; min-width: 0; }
@@ -608,13 +608,15 @@ details > summary { cursor: pointer; }
 kbd { font: 600 .8em ui-monospace, Menlo, monospace; padding: 1px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--paper); }
 @media (max-width: 760px) {
   .bulk-head { display: none; }
-  .bulk-row { grid-template-columns: minmax(96px, 120px) 1fr 36px; grid-template-areas: "sal name x" "side text text";
+  .bulk-row { grid-template-columns: minmax(96px, 120px) minmax(90px, 1fr) minmax(90px, 1fr) 36px; grid-template-areas: "sal name name x" "side mealdate mealtime mealtime" "text text text text";
     padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--soft) 40%, var(--paper)); }
   .bulk-row > :nth-child(1) { grid-area: sal; }
   .bulk-row > :nth-child(2) { grid-area: name; }
   .bulk-row > :nth-child(3) { grid-area: side; }
   .bulk-row > :nth-child(4) { grid-area: text; }
-  .bulk-row > :nth-child(5) { grid-area: x; }
+  .bulk-row > :nth-child(5) { grid-area: mealdate; }
+  .bulk-row > :nth-child(6) { grid-area: mealtime; }
+  .bulk-row > :nth-child(7) { grid-area: x; }
 }
 
 .sal-editor > summary { color: var(--ink); }
